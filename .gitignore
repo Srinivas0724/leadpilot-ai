@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+backend/.env
+frontend/.env
+.ssh/
+*.pem
+*.key
+.DS_Store
+Thumbs.db
